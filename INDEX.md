@@ -1,6 +1,6 @@
 # Содержание базы знаний ATV JOY CUSTOM
 
-Обновлено: автоматически скриптом sync_content.py. Статей: 20. Товаров с видеообзором: 340.
+Обновлено: автоматически скриптом sync_content.py. Статей: 45. Товаров с видеообзором: 340.
 
 ## Экспертные статьи: решения проблем владельцев BRP
 
@@ -24,6 +24,31 @@
 - [Туго переключаются передачи H/L/R на Can-Am Outlander и Defender: обгонная муфта, тяга и обороты](articles/can-am-tugo-pereklyuchayutsya-peredachi.md) — [на сайте](https://atvjc.ru/company/news/can-am-tugo-pereklyuchayutsya-peredachi/)
 - [Попала вода в вариатор квадроцикла Can-Am после брода или снега: что делать на месте и в сервисе](articles/can-am-voda-v-variatore-posle-broda.md) — [на сайте](https://atvjc.ru/company/news/can-am-voda-v-variatore-posle-broda/)
 - [Почему снегоход BRP Ski-Doo или Lynx рвёт ремни вариатора: причины и проверка шкивов](articles/skidoo-lynx-rvetsya-remen-variatora.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-rvetsya-remen-variatora/)
+- [Снегоход BRP с мотором 900 ACE глохнет или «тупит» на газ после прогрева: дроссель, датчики и впуск](articles/brp-lynx-900-ace-zaderzhka-gaza-posle-progreva.md) — [на сайте](https://atvjc.ru/company/news/brp-lynx-900-ace-zaderzhka-gaza-posle-progreva/)
+- [Плавающие ошибки на приборной панели снегохода BRP REV Gen4 и Gen5: контакты, масса и диагностика](articles/brp-skidoo-g4-propadayushchie-oshibki.md) — [на сайте](https://atvjc.ru/company/news/brp-skidoo-g4-propadayushchie-oshibki/)
+- [Износ коньков и схождение лыж на снегоходе Ski-Doo и Lynx: как проверить и почему снегоход «рыскает»](articles/brp-snegohod-konki-i-skhozhdenie-lyzh.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-konki-i-skhozhdenie-lyzh/)
+- [Трещины и отслоение резиновых впускных патрубков двухтактного снегохода BRP: подсос воздуха и риск для поршня](articles/brp-snegohod-otsloenie-reziny-vpusknykh-kollektorov.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-otsloenie-reziny-vpusknykh-kollektorov/)
+- [Как проверить б/у снегоход BRP Ski-Doo или Lynx перед покупкой: двигатель, вариатор, тоннель, гусеница и электроника](articles/brp-snegohod-proverka-bu-pered-pokupkoy.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-proverka-bu-pered-pokupkoy/)
+- [Ручной стартер снегохода BRP: как проверить шнур до сезона и не остаться в лесу](articles/brp-snegohod-proverka-ruchnogo-startera.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-proverka-ruchnogo-startera/)
+- [Сезонная ревизия ведомого шкива вариатора снегохода BRP: шлицы, подшипник и почему их нельзя забывать](articles/brp-snegohod-reviziya-vedomogo-variatora-shlitsy.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-reviziya-vedomogo-variatora-shlitsy/)
+- [Шиповка гусеницы снегохода BRP Ski-Doo и Lynx: когда она нужна и как влияет на управляемость и тоннель](articles/brp-snegohod-shipovka-gusenitsy.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-shipovka-gusenitsy/)
+- [Скребки (ice scratchers) на снегоходе BRP: зачем они нужны на насте и льду и как ими пользоваться](articles/brp-snegohod-skrebki-ice-scratchers.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-skrebki-ice-scratchers/)
+- [Вода в коробке передач или цепном редукторе снегохода BRP: откуда берётся и чем опасна](articles/brp-snegohod-voda-v-kpp-zaglushka.md) — [на сайте](https://atvjc.ru/company/news/brp-snegohod-voda-v-kpp-zaglushka/)
+- [Стук вариатора снегохода BRP на холостых: ролики, слайдеры и износ шкивов TRA, pDrive и eDrive](articles/brp-variator-stuk-na-kholostykh-roliki.md) — [на сайте](https://atvjc.ru/company/news/brp-variator-stuk-na-kholostykh-roliki/)
+- [Подготовка квадроцикла Can-Am Outlander к зимним поездкам: аккумулятор, жидкости, вариатор, шины и электроусилитель](articles/can-am-outlander-podgotovka-k-zime.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-podgotovka-k-zime/)
+- [Стартер на Can-Am Outlander щёлкает, но не крутит: реле, клеммы, масса или сам стартер](articles/can-am-outlander-starter-shchelkaet.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-starter-shchelkaet/)
+- [Заливает свечи на Can-Am Outlander: почему двигатель «захлёбывается» на морозе и как его продуть](articles/can-am-outlander-zalivaet-svechi.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-zalivaet-svechi/)
+- [Снегоход BRP с мотором 600 SDI троит, глохнет на ходу или не тянет: с чего начать поиск](articles/skidoo-lynx-600-sdi-pereboi-v-rabote.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-600-sdi-pereboi-v-rabote/)
+- [Свечи зажигания на BRP 600R и 850 E-TEC: какие ставить, когда менять и почему важна индексированная резьба](articles/skidoo-lynx-600r-etec-svechi-zazhiganiya.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-600r-etec-svechi-zazhiganiya/)
+- [Ошибки наддува и аварийный режим на снегоходах BRP с 900 ACE Turbo: что значат коды и что проверить](articles/skidoo-lynx-900-ace-turbo-oshibki-nadduva.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-900-ace-turbo-oshibki-nadduva/)
+- [Не работает кнопка «Старт» или реверс на снегоходе BRP Ski-Doo и Lynx: выключатель, реле и проводка](articles/skidoo-lynx-knopka-start-revers.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-knopka-start-revers/)
+- [Не включается задний ход на холодном снегоходе BRP: почему RER капризничает в мороз и как найти причину](articles/skidoo-lynx-ne-vklyuchaetsya-zadniy-hod.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-ne-vklyuchaetsya-zadniy-hod/)
+- [Оборванная подушка двигателя снегохода BRP: почему после этого «едятся» ремни и страдает вариатор](articles/skidoo-lynx-obryv-podushki-dvigatelya.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-obryv-podushki-dvigatelya/)
+- [Перегрев снегохода BRP на укатанной трассе и насте: теплообменники, антифриз и как не довести до беды](articles/skidoo-lynx-peregrev-na-naste.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-peregrev-na-naste/)
+- [Не греют ручки или курок газа на снегоходе BRP Ski-Doo и Lynx: обрыв нагревателя, разъём или питание](articles/skidoo-lynx-podogrev-ruchek-ne-greet.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-podogrev-ruchek-ne-greet/)
+- [«Ватная» ручка тормоза на снегоходе BRP в мороз: тормозная жидкость, воздух и колодки](articles/skidoo-lynx-tormoznaya-zhidkost-zamena.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-tormoznaya-zhidkost-zamena/)
+- [Конденсат и вода в бензобаке снегохода BRP зимой: как попадает, как проявляется и как избежать](articles/skidoo-lynx-voda-v-toplivnom-bake-kondensat.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-voda-v-toplivnom-bake-kondensat/)
+- [Курок газа на снегоходе BRP не возвращается или заедает в мороз: проверка и отзыв BRP 2025 года](articles/skidoo-lynx-zamerzanie-trosa-gaza.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-zamerzanie-trosa-gaza/)
 
 ## Товары: обзоры и характеристики
 
