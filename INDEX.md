@@ -1,6 +1,6 @@
 # Содержание базы знаний ATV JOY CUSTOM
 
-Обновлено: автоматически скриптом sync_content.py. Статей: 45. Товаров с видеообзором: 340.
+Обновлено: автоматически скриптом sync_content.py. Статей: 70. Товаров с видеообзором: 340.
 
 ## Экспертные статьи: решения проблем владельцев BRP
 
@@ -49,6 +49,31 @@
 - [«Ватная» ручка тормоза на снегоходе BRP в мороз: тормозная жидкость, воздух и колодки](articles/skidoo-lynx-tormoznaya-zhidkost-zamena.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-tormoznaya-zhidkost-zamena/)
 - [Конденсат и вода в бензобаке снегохода BRP зимой: как попадает, как проявляется и как избежать](articles/skidoo-lynx-voda-v-toplivnom-bake-kondensat.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-voda-v-toplivnom-bake-kondensat/)
 - [Курок газа на снегоходе BRP не возвращается или заедает в мороз: проверка и отзыв BRP 2025 года](articles/skidoo-lynx-zamerzanie-trosa-gaza.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-zamerzanie-trosa-gaza/)
+- [Как правильно проверять уровень масла в двигателе BRP с сухим картером (900 ACE / Maverick X3)](articles/brp-900-ace-uroven-masla-suhoy-karter.md) — [на сайте](https://atvjc.ru/company/news/brp-900-ace-uroven-masla-suhoy-karter/)
+- [Установка дополнительного LED-света на квадроцикл и снегоход BRP: реле, предохранители и генератор](articles/brp-ustanovka-dop-sveta-led-nagruzka.md) — [на сайте](https://atvjc.ru/company/news/brp-ustanovka-dop-sveta-led-nagruzka/)
+- [Обрыв или заклинивание троса переключения передач на Can-Am Defender HD10](articles/can-am-defender-obryv-trosa-kpp.md) — [на сайте](https://atvjc.ru/company/news/can-am-defender-obryv-trosa-kpp/)
+- [Установка и эксплуатация снегоотвала на Can-Am Outlander и Defender: нагрузка на лебёдку, раму и вариатор](articles/can-am-defender-podklyuchenie-snegootvala.md) — [на сайте](https://atvjc.ru/company/news/can-am-defender-podklyuchenie-snegootvala/)
+- [Can-Am Defender с кабиной и отопителем: почему садится аккумулятор и как оценить нагрузку на генератор](articles/can-am-defender-slabyy-akkumulyator-otopitel.md) — [на сайте](https://atvjc.ru/company/news/can-am-defender-slabyy-akkumulyator-otopitel/)
+- [Гусеницы на Can-Am Maverick X3 и Outlander: как перейти на зимний комплект и сохранить ремень вариатора](articles/can-am-maverick-x3-gusenitsy-i-peregrev-remnya.md) — [на сайте](https://atvjc.ru/company/news/can-am-maverick-x3-gusenitsy-i-peregrev-remnya/)
+- [Какое давление держать в шинах квадроцикла Can-Am зимой по снегу и летом по грязи](articles/can-am-outlander-davlenie-v-shinakh-zima-gryaz.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-davlenie-v-shinakh-zima-gryaz/)
+- [Консервация квадроцикла Can-Am Outlander на зиму: топливо, аккумулятор, шины и место хранения](articles/can-am-outlander-konservatsiya-na-zimu.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-konservatsiya-na-zimu/)
+- [Ошибка NO ECM COMMUNICATION на приборной панели Can-Am: причины и порядок проверки](articles/can-am-outlander-no-ecm-communication.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-no-ecm-communication/)
+- [Нет зарядки аккумулятора на Can-Am Outlander: диагностика статора и реле-регулятора](articles/can-am-outlander-plohaya-zaryadka-rele-regulyator.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-plohaya-zaryadka-rele-regulyator/)
+- [Потухла или зависла приборная панель BRP Can-Am Outlander: влага, питание и ремонт](articles/can-am-outlander-remont-pribornoy-paneli.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-remont-pribornoy-paneli/)
+- [Шприцевание подвески Can-Am Outlander: где искать точки смазки и какую смазку использовать зимой](articles/can-am-outlander-shpritsevanie-podveski.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-shpritsevanie-podveski/)
+- [Как выбрать аккумулятор для квадроцикла Can-Am и снегохода BRP: AGM, ёмкость и пусковой ток CCA](articles/can-am-outlander-vybor-akkumulyatora-agm.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-vybor-akkumulyatora-agm/)
+- [Поддерживающее зарядное устройство для BRP: как сохранить аккумулятор Can-Am, Ski-Doo и Lynx в межсезонье](articles/can-am-outlander-zaryadka-akb-maintainer.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-zaryadka-akb-maintainer/)
+- [Хранение родстера Can-Am Spyder и Ryker зимой: аккумулятор, топливо и давление в шинах](articles/can-am-spyder-konservatsiya-na-zimu.md) — [на сайте](https://atvjc.ru/company/news/can-am-spyder-konservatsiya-na-zimu/)
+- [Консервация гидроцикла Sea-Doo на зиму: как не разморозить двигатель и выхлоп в мороз](articles/seadoo-konservatsiya-na-zimu.md) — [на сайте](https://atvjc.ru/company/news/seadoo-konservatsiya-na-zimu/)
+- [Турбина и интеркулер снегохода BRP 900 ACE Turbo и Turbo R: уход зимой и проверка после поездки](articles/skidoo-lynx-900-ace-turbo-interkuler.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-900-ace-turbo-interkuler/)
+- [Ошибка P1562 на снегоходе BRP E-TEC: почему не стоит сразу менять конденсатор и как искать причину](articles/skidoo-lynx-etec-kondensator-p1562.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-etec-kondensator-p1562/)
+- [Обслуживание и перезаправка амортизаторов KYB Pro на снегоходах BRP Lynx и Ski-Doo](articles/skidoo-lynx-obsluzhivanie-amortizatorov-kyb.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-obsluzhivanie-amortizatorov-kyb/)
+- [Отдельная кнопка отключения ходовых огней на снегоходе BRP Lynx и Ski-Doo: варианты и безопасность](articles/skidoo-lynx-otklyuchenie-khodovykh-ogney.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-otklyuchenie-khodovykh-ogney/)
+- [Вариатор pDrive на Ski-Doo и Lynx: чистка, проверка роликов и регулировка кликеров](articles/skidoo-lynx-pdrive-obsluzhivanie.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-pdrive-obsluzhivanie/)
+- [Правильная высота и прогиб ремня вариатора в ведомом шкиве Ski-Doo и Lynx: зачем регулировать](articles/skidoo-lynx-regulirovka-natyazheniya-remnya-variatora.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-regulirovka-natyazheniya-remnya-variatora/)
+- [Дисплей 10,25 дюйма на Lynx и Ski-Doo: русификация меню, активация навигации и загрузка карт](articles/skidoo-lynx-rusifikatsiya-i-navigatsiya-10-25.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-rusifikatsiya-i-navigatsiya-10-25/)
+- [«Высокое напряжение батареи» на снегоходе BRP Lynx и Ski-Doo: проверка реле-регулятора, аккумулятора и проводки](articles/skidoo-lynx-vysokoe-napryazhenie-batarei.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-vysokoe-napryazhenie-batarei/)
+- [Масло для двухтактных снегоходов BRP E-TEC: какое XPS заливать и почему нельзя экономить на смазке](articles/skidoo-lynx-zamena-masla-2t-xps.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-zamena-masla-2t-xps/)
 
 ## Товары: обзоры и характеристики
 
