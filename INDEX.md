@@ -1,6 +1,6 @@
 # Содержание базы знаний ATV JOY CUSTOM
 
-Обновлено: автоматически скриптом sync_content.py. Статей: 70. Товаров с видеообзором: 340.
+Обновлено: автоматически скриптом sync_content.py. Статей: 95. Товаров с видеообзором: 340.
 
 ## Экспертные статьи: решения проблем владельцев BRP
 
@@ -74,6 +74,31 @@
 - [Дисплей 10,25 дюйма на Lynx и Ski-Doo: русификация меню, активация навигации и загрузка карт](articles/skidoo-lynx-rusifikatsiya-i-navigatsiya-10-25.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-rusifikatsiya-i-navigatsiya-10-25/)
 - [«Высокое напряжение батареи» на снегоходе BRP Lynx и Ski-Doo: проверка реле-регулятора, аккумулятора и проводки](articles/skidoo-lynx-vysokoe-napryazhenie-batarei.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-vysokoe-napryazhenie-batarei/)
 - [Масло для двухтактных снегоходов BRP E-TEC: какое XPS заливать и почему нельзя экономить на смазке](articles/skidoo-lynx-zamena-masla-2t-xps.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-zamena-masla-2t-xps/)
+- [Не подключается приложение BRP GO к снегоходу Ski-Doo или Lynx: телефон, кабель и настройки подключения](articles/brp-ne-podklyuchaetsya-brp-go.md) — [на сайте](https://atvjc.ru/company/news/brp-ne-podklyuchaetsya-brp-go/)
+- [Указатель уровня топлива на технике BRP врёт или скачет: поплавок, датчик и проводка](articles/brp-nevernye-pokazaniya-urovnya-topliva.md) — [на сайте](https://atvjc.ru/company/news/brp-nevernye-pokazaniya-urovnya-topliva/)
+- [Блок предохранителей и реле Can-Am Commander и Outlander: что проверять при отказе запуска и вентилятора](articles/can-am-commander-predokhraniteli-i-rele.md) — [на сайте](https://atvjc.ru/company/news/can-am-commander-predokhraniteli-i-rele/)
+- [Can-Am Maverick X3 не едет быстрее 20 км/ч: датчик ремня безопасности и режим ограничения](articles/can-am-maverick-x3-ogranichenie-skorosti-remen-bezopasnosti.md) — [на сайте](https://atvjc.ru/company/news/can-am-maverick-x3-ogranichenie-skorosti-remen-bezopasnosti/)
+- [Ошибка TPS FAULT на Can-Am Maverick X3: дроссельная заслонка и потеря тяги](articles/can-am-maverick-x3-tps-fault.md) — [на сайте](https://atvjc.ru/company/news/can-am-maverick-x3-tps-fault/)
+- [Первое (обкаточное) ТО Can-Am Outlander G3 850/1000R: что менять и что протягивать](articles/can-am-outlander-g3-pervoe-to.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-g3-pervoe-to/)
+- [Гул и вибрация заднего редуктора Can-Am Outlander: подшипники, главная пара и уровень масла](articles/can-am-outlander-gul-zadnego-reduktora.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-gul-zadnego-reduktora/)
+- [Вибрация на скорости на Can-Am Outlander: диагностика и шприцевание крестовин карданного вала](articles/can-am-outlander-krestoviny-kardana.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-krestoviny-kardana/)
+- [Люфт руля на Can-Am Outlander: втулки рулевой колонки, наконечники и отзыв BRP 2022](articles/can-am-outlander-lyuft-rulevoy-kolonki.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-lyuft-rulevoy-kolonki/)
+- [Не работает лебёдка на квадроцикле Can-Am: соленоид, контакты, просадка АКБ](articles/can-am-outlander-ne-rabotaet-lebedka.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-ne-rabotaet-lebedka/)
+- [Падение тяги и провалы газа на Can-Am Outlander: диагностика топливного насоса и сетки в баке](articles/can-am-outlander-neispravnost-benzonasosa.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-neispravnost-benzonasosa/)
+- [Подтекает антифриз из дренажного отверстия помпы Rotax на Can-Am: износ сальника](articles/can-am-outlander-podtekaet-antifriz-pompa.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-podtekaet-antifriz-pompa/)
+- [Проваливается ручка тормоза на Can-Am Outlander: воздух в системе, износ колодок и суппорты](articles/can-am-outlander-tormoza-provalivaetsya-ruchka.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-tormoza-provalivaetsya-ruchka/)
+- [Порвался пыльник ШРУСа на квадроцикле Can-Am: сколько можно ехать и почему нельзя тянуть с заменой](articles/can-am-outlander-zamena-pylnika-shrusa.md) — [на сайте](https://atvjc.ru/company/news/can-am-outlander-zamena-pylnika-shrusa/)
+- [Заклинил подшипник коленвала Rotax 550F после ремонта: подбор подшипников и ошибки сборки](articles/skidoo-lynx-550f-zaklinivanie-podshipnika-kolenvala.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-550f-zaklinivanie-podshipnika-kolenvala/)
+- [Загорается лампа давления масла на снегоходе BRP 900 ACE: как отличить неисправность датчика от реальной проблемы](articles/skidoo-lynx-900-ace-lampa-davleniya-masla.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-900-ace-lampa-davleniya-masla/)
+- [Мигает или горит лампа масла на двухтактном снегоходе BRP E-TEC: уровень масла, датчик и ошибки системы смазки](articles/skidoo-lynx-etec-migaet-lampa-masla.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-etec-migaet-lampa-masla/)
+- [Не работает задний фонарь или стоп-сигнал на снегоходе BRP Ski-Doo и Lynx: лампа, разъёмы и проводка](articles/skidoo-lynx-ne-rabotaet-zadniy-fonar.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-ne-rabotaet-zadniy-fonar/)
+- [Снегоход BRP теряет тягу при наклоне: диагностика перебоев на косогоре](articles/skidoo-lynx-pereboi-pri-naklone.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-pereboi-pri-naklone/)
+- [Гусеница снегохода BRP проскакивает в глубоком снегу: ведущие звёзды, окна гусеницы и натяжение](articles/skidoo-lynx-proskakivaet-gusenitsa-v-pukhlyake.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-proskakivaet-gusenitsa-v-pukhlyake/)
+- [Снегоход BRP попал в воду зимой: восстановление двигателя и проверка системы смазки после извлечения](articles/skidoo-lynx-snegohod-provalilsya-pod-led.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-snegohod-provalilsya-pod-led/)
+- [Течёт масло из-под клапанных крышек снегохода BRP: деформация крышек, прокладки и проверка](articles/skidoo-lynx-tech-masla-klapannaya-kryshka.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-tech-masla-klapannaya-kryshka/)
+- [Трещины и повреждения тоннеля снегохода BRP: где искать и когда нужен ремонт с усилением](articles/skidoo-lynx-treshchiny-tunnelya.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-treshchiny-tunnelya/)
+- [Задняя подвеска снегохода BRP заклинивает в сильный мороз и забивается льдом: причины и уход](articles/skidoo-lynx-zakusyvaet-podvesku-v-moroz.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-zakusyvaet-podvesku-v-moroz/)
+- [Запотевают фары на снегоходе BRP Ski-Doo и Lynx: естественный конденсат или нарушенная герметичность](articles/skidoo-lynx-zapotevayut-fary.md) — [на сайте](https://atvjc.ru/company/news/skidoo-lynx-zapotevayut-fary/)
 
 ## Товары: обзоры и характеристики
 
